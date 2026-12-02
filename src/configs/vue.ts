@@ -50,7 +50,7 @@ export function vueConfigs<const TConfig extends BaseConfig = BaseConfig>() {
         "vue/match-component-import-name": "error",
         "vue/next-tick-style": ["error", "promise"],
         "vue/no-boolean-default": "error",
-        "vue/no-content-outside-blocks": "error",
+        "vue/no-content-outside-block": "error",
         "vue/no-define-model-default": "error",
         "vue/no-deprecated-html-elements": "error",
         "vue/no-duplicate-attr-inheritance": "error",
