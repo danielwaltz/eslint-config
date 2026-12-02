@@ -1,4 +1,12 @@
+minimumReleaseAge: 0
+minimumReleaseAgeExcludePrune: true
+
+trustPolicy: no-downgrade
+
+trustPolicyExcludePrune: true
+
+shellEmulator: true
+
 allowBuilds:
   esbuild: true
   unrs-resolver: true
-minimumReleaseAge: 0

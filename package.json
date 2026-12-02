@@ -24,13 +24,13 @@
     "registry": "https://registry.npmjs.org/"
   },
   "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.15.0"
-    },
     "runtime": {
       "name": "node",
       "version": "26.12.1"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.15.0"
     }
   },
   "scripts": {
