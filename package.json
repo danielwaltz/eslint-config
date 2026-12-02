@@ -26,11 +26,11 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.12.1"
+      "version": "26.14.0"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.15.0"
+      "version": "12.25.1"
     }
   },
   "scripts": {
