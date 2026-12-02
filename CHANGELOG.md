@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v4.2.1
+
+[compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.2.0...v4.2.1)
+
+### 🩹 Fixes
+
+- Update vue rule name ([fbb4ea6](https://github.com/danielwaltz/eslint-config/commit/fbb4ea6))
+
+### ❤️ Contributors
+
+- Daniel Waltz ([@danielwaltz](https://github.com/danielwaltz))
+
 ## v4.2.0
 
 [compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.1.3...v4.2.0)
