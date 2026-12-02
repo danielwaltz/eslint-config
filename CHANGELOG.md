@@ -1,6 +1,27 @@
 # Changelog
 
 
+## v4.2.0
+
+[compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.1.3...v4.2.0)
+
+### 🚀 Enhancements
+
+- Add new vue rules ([c62e6e4](https://github.com/danielwaltz/eslint-config/commit/c62e6e4))
+
+### 🩹 Fixes
+
+- Update configs ([eddc43f](https://github.com/danielwaltz/eslint-config/commit/eddc43f))
+
+### 🏡 Chore
+
+- Fix lint issues ([bb453b0](https://github.com/danielwaltz/eslint-config/commit/bb453b0))
+- Update engines ([e01a8a6](https://github.com/danielwaltz/eslint-config/commit/e01a8a6))
+
+### ❤️ Contributors
+
+- Daniel Waltz ([@danielwaltz](https://github.com/danielwaltz))
+
 ## v4.1.3
 
 [compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.1.2...v4.1.3)
