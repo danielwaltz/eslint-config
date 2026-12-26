@@ -53,6 +53,7 @@ export function vueConfigs<const TConfig extends BaseConfig = BaseConfig>() {
         "vue/no-content-outside-block": "error",
         "vue/no-define-model-default": "error",
         "vue/no-deprecated-html-elements": "error",
+        "vue/no-dollar-el": "error",
         "vue/no-duplicate-attr-inheritance": "error",
         "vue/no-empty-component-block": "error",
         "vue/no-import-compiler-macros": "error",
