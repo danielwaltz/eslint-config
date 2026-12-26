@@ -44,14 +44,13 @@
   },
   "peerDependencies": {
     "eslint": ">=9",
-    "prettier": ">=3"
+    "oxfmt": ">=0.84.0"
   },
   "dependencies": {
     "@e18e/eslint-plugin": "^0.8.1",
     "@sxzz/eslint-config": "^9.1.0",
     "eslint-flat-config-utils": "^3.2.0",
     "eslint-plugin-erasable-syntax-only": "^0.8.0",
-    "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-unicorn": "^81.0.2",
     "eslint-plugin-vuejs-accessibility": "^2.6.3"
   },
@@ -62,7 +61,7 @@
     "changelogen": "^0.6.2",
     "eslint": "^10.17.0",
     "jiti": "^2.7.0",
-    "prettier": "^3.10.3",
+    "oxfmt": "^0.84.0",
     "tsdown": "^0.23.13",
     "tsrs": "^7.1.0"
   }
