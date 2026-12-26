@@ -1,6 +1,29 @@
 # Changelog
 
 
+## v5.0.0
+
+[compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.2.2...v5.0.0)
+
+### 🚀 Enhancements
+
+- ⚠️  Replace prettier with oxfmt ([ab55f5f](https://github.com/danielwaltz/eslint-config/commit/ab55f5f))
+- Add new no dollar el rule ([fd50aed](https://github.com/danielwaltz/eslint-config/commit/fd50aed))
+
+### 🏡 Chore
+
+- ⚠️  Update min peer dep range for eslint ([a48a1ce](https://github.com/danielwaltz/eslint-config/commit/a48a1ce))
+- Cleanup ([09d023c](https://github.com/danielwaltz/eslint-config/commit/09d023c))
+
+#### ⚠️ Breaking Changes
+
+- ⚠️  Replace prettier with oxfmt ([ab55f5f](https://github.com/danielwaltz/eslint-config/commit/ab55f5f))
+- ⚠️  Update min peer dep range for eslint ([a48a1ce](https://github.com/danielwaltz/eslint-config/commit/a48a1ce))
+
+### ❤️ Contributors
+
+- Daniel Waltz ([@danielwaltz](https://github.com/danielwaltz))
+
 ## v4.2.2
 
 [compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.2.1...v4.2.2)
