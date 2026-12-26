@@ -5,7 +5,7 @@ import type { ResolvableFlatConfig } from "eslint-flat-config-utils";
 export function e18eConfigs<const TConfig extends BaseConfig = BaseConfig>() {
   return [
     {
-      ...(e18e.configs!.recommended as TConfig),
+      ...e18e.configs.recommended,
       name: "danielwaltz/e18e",
     },
   ] as const satisfies ResolvableFlatConfig<TConfig>;

@@ -219,9 +219,6 @@ importers:
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)
-      jiti:
-        specifier: ^2.7.0
-        version: 2.7.0
       oxfmt:
         specifier: ^0.84.0
         version: 0.84.0

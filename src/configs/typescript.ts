@@ -8,7 +8,7 @@ export function typescriptConfigs<
   return [
     {
       name: "danielwaltz/erasable-syntax-only",
-      ...(erasableSyntaxOnly.configs.recommended as BaseConfig),
+      ...erasableSyntaxOnly.configs.recommended,
     },
   ] as const satisfies ResolvableFlatConfig<TConfig>;
 }
