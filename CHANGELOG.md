@@ -1,6 +1,23 @@
 # Changelog
 
 
+## v4.2.2
+
+[compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.2.1...v4.2.2)
+
+### 🩹 Fixes
+
+- Update configs ([7ae1118](https://github.com/danielwaltz/eslint-config/commit/7ae1118))
+
+### 🏡 Chore
+
+- Update engines ([dfaa307](https://github.com/danielwaltz/eslint-config/commit/dfaa307))
+- Move from typescript to tsrs ([fd1c158](https://github.com/danielwaltz/eslint-config/commit/fd1c158))
+
+### ❤️ Contributors
+
+- Daniel Waltz ([@danielwaltz](https://github.com/danielwaltz))
+
 ## v4.2.1
 
 [compare changes](https://github.com/danielwaltz/eslint-config/compare/v4.2.0...v4.2.1)
