@@ -51,6 +51,7 @@
     "@sxzz/eslint-config": "^9.1.0",
     "eslint-flat-config-utils": "^3.2.0",
     "eslint-plugin-erasable-syntax-only": "^0.8.0",
+    "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-unicorn": "^81.0.2",
     "eslint-plugin-vuejs-accessibility": "^2.6.3"
   },
@@ -63,6 +64,6 @@
     "jiti": "^2.7.0",
     "prettier": "^3.10.3",
     "tsdown": "^0.23.13",
-    "typescript": "~7.1.2"
+    "tsrs": "^7.1.0"
   }
 }
